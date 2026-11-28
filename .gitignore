@@ -42,7 +42,6 @@ __pycache__/
 *_vec.json
 api_vec.json
 local_vec.json
-model_inventory.md
 
 # OS/editor noise
 .DS_Store
